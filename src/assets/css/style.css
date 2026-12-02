@@ -448,7 +448,21 @@ h1, h2, h3 { font-stretch: 125%; font-weight: 700; letter-spacing: -.025em; text
 }
 
 /* visit: photo and the door board */
-.visit { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 12px; align-items: stretch; }
+.visit { display: block; }
+/* hours board across the full width: name, note and buttons left, the week right */
+@media (min-width: 861px) {
+  .visit .board { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); grid-template-areas: "head table" "note table" "actions table"; grid-template-rows: auto auto 1fr; column-gap: clamp(2rem, 1rem + 4vw, 5rem); }
+  .visit .board__head { grid-area: head; }
+  .visit .hours { grid-area: table; margin: 0; align-self: start; }
+  .visit .board__note { grid-area: note; margin: 1.5rem 0; }
+  .visit .board .actions { grid-area: actions; align-self: start; }
+}
+/* "Sprechzeiten" stays one word on one line */
+#laden .board h2 { font-size: clamp(1.9rem, .9rem + 2.2vw, 2.7rem); line-height: 1.02; overflow-wrap: normal; word-break: keep-all; hyphens: manual; }
+@media (max-width: 560px) {
+  .visit .board__head { flex-direction: column; align-items: flex-start; gap: .9rem; }
+  .visit .board__logo { width: 96px; }
+}
 .visit__photo { border-radius: var(--r); overflow: hidden; }
 .visit__photo picture { display: block; height: 100%; }
 .visit__photo img { width: 100%; height: 100%; object-fit: cover; }
