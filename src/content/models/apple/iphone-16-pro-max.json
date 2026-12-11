@@ -22,7 +22,7 @@
     {
       "service": "akku",
       "label": "",
-      "price": 119,
+      "price": 129,
       "from": false,
       "onRequest": false,
       "note": ""
