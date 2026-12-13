@@ -14,7 +14,7 @@
     {
       "service": "display",
       "label": "Display – Originalqualität",
-      "price": null,
+      "price": 379,
       "from": false,
       "onRequest": false,
       "note": ""
@@ -22,7 +22,7 @@
     {
       "service": "akku",
       "label": "",
-      "price": null,
+      "price": 119,
       "from": false,
       "onRequest": false,
       "note": ""
@@ -30,7 +30,7 @@
     {
       "service": "backcover",
       "label": "",
-      "price": null,
+      "price": 139,
       "from": false,
       "onRequest": false,
       "note": ""
@@ -38,7 +38,7 @@
     {
       "service": "ladebuchse",
       "label": "",
-      "price": null,
+      "price": 149,
       "from": false,
       "onRequest": false,
       "note": ""
