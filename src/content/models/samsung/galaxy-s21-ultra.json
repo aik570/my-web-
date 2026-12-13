@@ -46,7 +46,7 @@
     {
       "service": "hauptkamera",
       "label": "",
-      "price": null,
+      "price": 219,
       "from": false,
       "onRequest": true,
       "note": ""
@@ -78,7 +78,7 @@
     {
       "service": "wasserschaden",
       "label": "",
-      "price": 93,
+      "price": 60,
       "from": false,
       "onRequest": false,
       "note": ""
@@ -94,7 +94,7 @@
     {
       "service": "panzerglas",
       "label": "",
-      "price": 35,
+      "price": 25,
       "from": false,
       "onRequest": false,
       "note": ""
