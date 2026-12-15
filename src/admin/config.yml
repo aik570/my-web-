@@ -585,7 +585,7 @@ collections:
             label: Fehleranalyse
             widget: object
             fields:
-              - { name: amount, label: Preis in €, widget: number, value_type: float, min: 0, hint: 'Gilt überall: Preisrechner, Modellseiten (Zeile Fehleranalyse), Leistungen, FAQ, Hinweise. Im Text „{befund}" schreiben, um den Betrag einzusetzen.' }
+              - { name: amount, label: Preis in €, widget: number, value_type: float, min: 0, hint: 'Allgemeiner Preis: gilt für alle Modelle ohne eigenen Fehleranalyse-Preis sowie für Leistungen, FAQ und Hinweise. Eigener Preis für ein Modell (z. B. iPad): Preise › Modell › Zeile „fehleranalyse" › Preis. Im Text „{befund}" schreiben, um den Betrag einzusetzen.' }
               - { name: text, label: Text, widget: text }
           - name: warranty
             label: Garantie (gilt überall)

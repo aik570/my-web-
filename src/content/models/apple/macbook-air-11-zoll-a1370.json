@@ -86,7 +86,7 @@
     {
       "service": "fehleranalyse",
       "label": "",
-      "price": 35,
+      "price": null,
       "from": false,
       "onRequest": false,
       "note": ""
