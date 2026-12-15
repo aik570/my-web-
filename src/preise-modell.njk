@@ -85,7 +85,7 @@ eleventyComputed:
         <a class="btn btn--quiet" id="sum-mail" href="mailto:{{ site.email }}?subject={{ ('Reparaturanfrage: ' ~ m.brand ~ ' ' ~ m.name) | urlencode }}">Per E-Mail anfragen</a>
         {%- if site.whatsapp %}<a class="btn btn--quiet" id="sum-wa" target="_blank" rel="noopener" href="https://wa.me/{{ site.whatsapp | replace('+', '') }}">WhatsApp</a>{% endif %}
       </div>
-      <p class="selector__hint">{% if pricesMeta.vatNote %}{{ pricesMeta.vatNote }} · {% endif %}Den Preis bestätigen wir Ihnen vor der Reparatur. Fehleranalyse ab {{ site.diagnosisFee.amount | euro }}, wird bei einer Reparatur verrechnet.</p>
+      <p class="selector__hint">{% if pricesMeta.vatNote %}{{ pricesMeta.vatNote }} · {% endif %}Den Preis bestätigen wir Ihnen vor der Reparatur. {%- set faPrice = site.diagnosisFee.amount %}{%- for r in m.repairs %}{% if r.service == 'fehleranalyse' and r.price != null %}{% set faPrice = r.price %}{% endif %}{% endfor %}Fehleranalyse {{ faPrice | euro }}, wird bei einer Reparatur verrechnet.</p>
     </aside>
   </div>
 </section>
