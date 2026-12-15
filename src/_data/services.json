@@ -27,6 +27,13 @@
       "text": "Komplexe Fehler auf der Hauptplatine, zum Beispiel wenn das Gerät nicht startet oder nicht lädt.",
       "duration": "Dauer nach Diagnose",
       "icon": "chip"
+    },
+    {
+      "id": "fehleranalyse",
+      "title": "Fehleranalyse",
+      "text": "Gerät startet nicht oder der Fehler ist unklar? Wir finden die Ursache. Lassen Sie reparieren, wird der Betrag verrechnet.",
+      "duration": "ab {befund}",
+      "icon": "search"
     }
   ]
 }

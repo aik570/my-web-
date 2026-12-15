@@ -860,7 +860,7 @@ collections:
               - { name: title, label: Titel, widget: string, pattern: ['^.{2,30}$', 'Höchstens 30 Zeichen'] }
               - { name: text, label: Text, widget: text, pattern: ['^[\s\S]{10,160}$', '10 bis 160 Zeichen'] }
               - { name: duration, label: Dauer, widget: string }
-              - { name: icon, label: Piktogramm, widget: select, options: [{ label: Display, value: display }, { label: Akku, value: battery }, { label: Wasser, value: water }, { label: Platine, value: chip }] }
+              - { name: icon, label: Piktogramm, widget: select, options: [{ label: Display, value: display }, { label: Akku, value: battery }, { label: Wasser, value: water }, { label: Platine, value: chip }, { label: Lupe (Fehleranalyse), value: search }], hint: 'Dauer-Feld: „{befund}" setzt den Preis der Fehleranalyse ein, z. B. „ab {befund}"' }
 
       - name: leistungen
         label: Reparaturleistungen (Seite /leistungen/)

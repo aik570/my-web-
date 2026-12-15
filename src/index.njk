@@ -114,9 +114,9 @@ bodyClass: is-home
           {% include "partials/pictogram.njk" %}
           <div class="sign__body">
             <h3>{{ s.title }}</h3>
-            <p>{{ s.text }}</p>
+            <p>{{ s.text | fill }}</p>
           </div>
-          <a class="sign__time" href="/preise/#{{ s.id }}">{{ s.duration }}<span class="sr"> – Preise für {{ s.title }}</span></a>
+          <a class="sign__time" href="/preise/#{{ s.id }}">{{ s.duration | fill }}<span class="sr"> – Preise für {{ s.title }}</span></a>
         </li>
         {%- endfor %}
       </ul>
