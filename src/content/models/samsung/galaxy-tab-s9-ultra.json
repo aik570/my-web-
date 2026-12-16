@@ -78,7 +78,7 @@
     {
       "service": "wasserschaden",
       "label": "",
-      "price": 110,
+      "price": 80,
       "from": false,
       "onRequest": false,
       "note": ""
@@ -86,7 +86,7 @@
     {
       "service": "fehleranalyse",
       "label": "",
-      "price": null,
+      "price": 60,
       "from": false,
       "onRequest": false,
       "note": ""
