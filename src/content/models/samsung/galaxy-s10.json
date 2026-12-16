@@ -22,7 +22,7 @@
     {
       "service": "akku",
       "label": "",
-      "price": 79,
+      "price": 89,
       "from": false,
       "onRequest": false,
       "note": ""
@@ -38,7 +38,7 @@
     {
       "service": "ladebuchse",
       "label": "",
-      "price": 79,
+      "price": 99,
       "from": false,
       "onRequest": false,
       "note": ""
@@ -78,7 +78,7 @@
     {
       "service": "wasserschaden",
       "label": "",
-      "price": 69,
+      "price": 60,
       "from": false,
       "onRequest": false,
       "note": ""
@@ -86,7 +86,7 @@
     {
       "service": "fehleranalyse",
       "label": "",
-      "price": null,
+      "price": 40,
       "from": false,
       "onRequest": false,
       "note": ""
@@ -94,7 +94,7 @@
     {
       "service": "panzerglas",
       "label": "",
-      "price": 32,
+      "price": 25,
       "from": false,
       "onRequest": false,
       "note": ""
