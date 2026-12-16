@@ -22,7 +22,7 @@
     {
       "service": "akku",
       "label": "",
-      "price": 99,
+      "price": 119,
       "from": false,
       "onRequest": false,
       "note": ""
@@ -86,7 +86,7 @@
     {
       "service": "fehleranalyse",
       "label": "",
-      "price": null,
+      "price": 40,
       "from": false,
       "onRequest": false,
       "note": ""
