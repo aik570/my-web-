@@ -15,11 +15,11 @@
       "icon": "battery"
     },
     {
-      "id": "wasserschaden",
-      "title": "Wasserschaden",
-      "text": "Ausschalten, nicht laden, schnell vorbeibringen. Wir reinigen, trocknen und prüfen jede Baugruppe.",
-      "duration": "2-3 Stunden",
-      "icon": "water"
+      "id": "backcover",
+      "title": "Backcover",
+      "text": "Rückseite gesprungen oder gesplittert? Wir tauschen das Backcover sauber aus, passend zu Ihrem Modell.",
+      "duration": "Preis je Modell",
+      "icon": "back"
     },
     {
       "id": "platine",
@@ -33,7 +33,16 @@
       "title": "Fehleranalyse",
       "text": "Gerät startet nicht oder der Fehler ist unklar? Wir finden die Ursache. Lassen Sie reparieren, wird der Betrag verrechnet.",
       "duration": "ab {befund}",
-      "icon": "search"
+      "icon": "search",
+      "wide": true
+    },
+    {
+      "id": "wasserschaden",
+      "title": "Wasserschaden",
+      "text": "Ausschalten, nicht laden, schnell vorbeibringen. Wir reinigen, trocknen und prüfen jede Baugruppe.",
+      "duration": "ab 60 €",
+      "icon": "water",
+      "wide": true
     }
   ]
 }

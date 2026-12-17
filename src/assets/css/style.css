@@ -367,7 +367,7 @@ h1, h2, h3 { font-stretch: 125%; font-weight: 700; letter-spacing: -.025em; text
 
 /* signs: hospital wayfinding panels */
 .signs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-.signs > .sign:last-child:nth-child(odd) { grid-column: 1 / -1; }   /* an odd last card (e.g. Fehleranalyse) spans the row */
+.signs > .sign--wide { grid-column: 1 / -1; }   /* „Breit" in the CMS: the card spans the row (Fehleranalyse, Wasserschaden) */
 .sign {
   display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: 1fr auto;
   gap: 1rem 1.5rem; min-height: 15rem;

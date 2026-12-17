@@ -110,7 +110,7 @@ bodyClass: is-home
 
       <ul class="signs">
         {%- for s in services.items %}
-        <li class="sign reveal">
+        <li class="sign{% if s.wide %} sign--wide{% endif %} reveal">
           {% include "partials/pictogram.njk" %}
           <div class="sign__body">
             <h3>{{ s.title }}</h3>
@@ -121,13 +121,6 @@ bodyClass: is-home
         {%- endfor %}
       </ul>
 
-      <div class="rx reveal">
-        <div class="rx__head"><span>Befund</span><span>Fehleranalyse</span></div>
-        <div class="rx__body">
-          <p class="rx__price">{{ site.diagnosisFee.amount | euro }}</p>
-          <p class="rx__text">{{ site.diagnosisFee.text }}</p>
-        </div>
-      </div>
     </div>
   </section>
 

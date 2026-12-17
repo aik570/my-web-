@@ -859,8 +859,9 @@ collections:
               - { name: id, label: Kürzel, widget: string, pattern: ['^[a-z0-9-]+$', 'Nur Kleinbuchstaben'], hint: 'Gleich wie die Reparaturart, damit „Preise →" filtert' }
               - { name: title, label: Titel, widget: string, pattern: ['^.{2,30}$', 'Höchstens 30 Zeichen'] }
               - { name: text, label: Text, widget: text, pattern: ['^[\s\S]{10,160}$', '10 bis 160 Zeichen'] }
-              - { name: duration, label: Dauer, widget: string }
-              - { name: icon, label: Piktogramm, widget: select, options: [{ label: Display, value: display }, { label: Akku, value: battery }, { label: Wasser, value: water }, { label: Platine, value: chip }, { label: Lupe (Fehleranalyse), value: search }], hint: 'Dauer-Feld: „{befund}" setzt den Preis der Fehleranalyse ein, z. B. „ab {befund}"' }
+              - { name: duration, label: Dauer oder Preis, widget: string, hint: 'z. B. „60 Minuten" oder „ab 60 €"; „{befund}" setzt den Preis der Fehleranalyse ein' }
+              - { name: wide, label: Breit (ganze Zeile), widget: boolean, default: false, required: false }
+              - { name: icon, label: Piktogramm, widget: select, options: [{ label: Display, value: display }, { label: Akku, value: battery }, { label: Wasser, value: water }, { label: Platine, value: chip }, { label: Lupe (Fehleranalyse), value: search }, { label: Rückseite (Backcover), value: back }], hint: 'Dauer-Feld: „{befund}" setzt den Preis der Fehleranalyse ein, z. B. „ab {befund}"' }
 
       - name: leistungen
         label: Reparaturleistungen (Seite /leistungen/)
