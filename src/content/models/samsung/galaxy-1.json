@@ -1,0 +1,19 @@
+{
+  "category": "Smartphone",
+  "photo": {
+    "rightsConfirmed": true
+  },
+  "repairs": [
+    {
+      "from": false,
+      "onRequest": false,
+      "service": "akku"
+    },
+    {
+      "from": false,
+      "onRequest": false,
+      "service": "display"
+    }
+  ],
+  "name": "Galaxy 1"
+}
